@@ -3,7 +3,7 @@
 **Zhengyan Jiang · Project Lead**  
 Tongji University · Team of three · March 2024 – June 2025
 
-Students can type a history question and check the sources behind the answer, or ask it aloud and watch a digital instructor respond on their phone. We built the app to teach the history of the Communist Party of China.
+Students can type a history question and check the sources behind the answer, or ask it aloud and watch a digital instructor respond on their phone. We built the app for history education.
 
 I led the team, built the Flutter app, Python speech service and TCP relay, and coordinated the integration of our campus AI services with a public media server. I tested the full conversation on a phone, from microphone input to synchronized video playback.
 
