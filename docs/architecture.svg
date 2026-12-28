@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664"><title>System architecture</title>
+<rect x="0" y="0" width="1080" height="664" rx="10" fill="#faf8f6"/>
+<text x="28" y="46" text-anchor="start" font-family="Arial, sans-serif" font-size="28" fill="#242b36" font-weight="700">System architecture</text>
+<rect x="595" y="27" width="21" height="21" rx="10" fill="#233248"/>
+<text x="625" y="44" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#233248" font-weight="500">My implementations</text>
+<rect x="825" y="27" width="21" height="21" rx="10" fill="#e1d5ca"/>
+<text x="855" y="44" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#233248" font-weight="500">Integrated services</text>
+<text x="32" y="94" text-anchor="start" font-family="Arial, sans-serif" font-size="19" fill="#a52135" font-weight="700">01    Voice and video</text>
+<rect x="32" y="148" width="296" height="80" rx="10" fill="#233248"/>
+<text x="180" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Flutter microphone</text>
+<text x="180" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">WebRTC publish</text>
+<rect x="392" y="148" width="296" height="80" rx="10" fill="#ebe4dd"/>
+<text x="540" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#233248" font-weight="700">SRS audio</text>
+<text x="540" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#534b46" font-weight="500">live/audio · WebRTC</text>
+<rect x="752" y="148" width="296" height="80" rx="10" fill="#233248"/>
+<text x="900" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Speech worker</text>
+<text x="900" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">Vosk ASR + VAD + buffer</text>
+<path transform="translate(360 188) rotate(0)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<path transform="translate(720 188) rotate(0)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<path transform="translate(900 258) rotate(90)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<text x="866" y="264" text-anchor="end" font-family="Arial, sans-serif" font-size="18" fill="#a52135" font-weight="600">POST /api/query</text>
+<rect x="752" y="288" width="296" height="80" rx="10" fill="#ebe4dd"/>
+<text x="900" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#233248" font-weight="700">Campus AI service</text>
+<text x="900" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#534b46" font-weight="500">Retrieval + generation</text>
+<rect x="392" y="288" width="296" height="80" rx="10" fill="#233248"/>
+<text x="540" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">TCP relay</text>
+<text x="540" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">Forward response text</text>
+<rect x="32" y="288" width="296" height="80" rx="10" fill="#ebe4dd"/>
+<text x="180" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#233248" font-weight="700">Avatar renderer</text>
+<text x="180" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#534b46" font-weight="500">Speech synthesis + lip sync</text>
+<path transform="translate(720 328) rotate(180)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<path transform="translate(360 328) rotate(180)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<path transform="translate(180 398) rotate(90)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<text x="215" y="404" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#a52135" font-weight="600">RTMP</text>
+<rect x="32" y="428" width="296" height="80" rx="10" fill="#ebe4dd"/>
+<text x="180" y="461" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#233248" font-weight="700">SRS video</text>
+<text x="180" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#534b46" font-weight="500">live/video · WebRTC</text>
+<rect x="392" y="428" width="296" height="80" rx="10" fill="#233248"/>
+<text x="540" y="461" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Flutter player</text>
+<text x="540" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">Video and audio playback</text>
+<path transform="translate(360 468) rotate(0)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<rect x="752" y="428" width="296" height="80" rx="10" fill="#233248"/>
+<text x="900" y="461" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Connection monitor</text>
+<text x="900" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">Bitrate, fps, loss and RTT</text>
+<path d="M695 468H745" stroke="#a52135" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+<text x="720" y="415" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#a52135" font-weight="600">WebRTC stats</text>
+<text x="32" y="552" text-anchor="start" font-family="Arial, sans-serif" font-size="19" fill="#a52135" font-weight="700">02    Text chat</text>
+<rect x="32" y="570" width="296" height="80" rx="10" fill="#233248"/>
+<text x="180" y="603" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Flutter chat</text>
+<text x="180" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">POST /api/text</text>
+<rect x="392" y="570" width="296" height="80" rx="10" fill="#ebe4dd"/>
+<text x="540" y="603" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#233248" font-weight="700">Campus AI service</text>
+<text x="540" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#534b46" font-weight="500">FAISS + Ollama</text>
+<rect x="752" y="570" width="296" height="80" rx="10" fill="#233248"/>
+<text x="900" y="603" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="white" font-weight="700">Flutter chat</text>
+<text x="900" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e0e7f0" font-weight="500">Answer with references</text>
+<path transform="translate(360 610) rotate(0)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<path transform="translate(720 610) rotate(0)" d="M-19 0H17 M8 -8L17 0 8 8" stroke="#a52135" stroke-width="3" fill="none"/>
+<text x="32" y="128" text-anchor="start" font-family="Arial, sans-serif" font-size="18" fill="#233248" font-weight="500">Audio travels through a public SRS server to the speech worker. Video returns through the same server.</text>
+</svg>

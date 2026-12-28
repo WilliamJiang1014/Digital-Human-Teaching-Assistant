@@ -1,0 +1,14 @@
+.env
+.env.*
+*.wav
+*.apk
+*.jks
+*.keystore
+**/__pycache__/
+*.pyc
+.venv/
+.dart_tool/
+build/
+.idea/
+.DS_Store
+vosk-model*/
