@@ -58,6 +58,8 @@ The mobile client uses two paths. Text chat retrieves a written answer with refe
 
 **When can the instructor start talking?** Our model service passes each completed sentence through my relay to the avatar renderer. Speech synthesis and lip sync can begin on the first sentence while the model generates the rest.
 
+In our end-to-end tests, the avatar began speaking in approximately five seconds, with less than two seconds between subsequent sentences.
+
 ![Input buffering and overlapping response generation with speech playback](docs/timing.svg)
 
 ## Integration challenges and solutions
